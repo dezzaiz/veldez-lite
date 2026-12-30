@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.VeldezLite" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#FF111113</item>
+        <item name="android:navigationBarColor">#FF111113</item>
+    </style>
+</resources>
